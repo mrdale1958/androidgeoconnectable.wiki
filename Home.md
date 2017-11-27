@@ -5,4 +5,5 @@ Welcome to the androidgeoconnectable wiki!
 [Building a sensor server machine (Raspberry Pi)](new-raspberry-pi)
 ## Getting Software Updates
 [Android app](Notes-for-getting-updates)
+
 [Sensor server](How-to-update-raspberry-pi)
