@@ -1,3 +1,5 @@
 Welcome to the androidgeoconnectable wiki!
-Building a new display machine (android-x86)
-Building a sensor server machine (Raspberry Pi)
+
+[linkBuilding a new display machine (android-x86)]()
+
+[link Building a sensor server machine (Raspberry Pi)]()
