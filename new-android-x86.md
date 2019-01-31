@@ -11,26 +11,28 @@
 * adb shell wm size 1920x1440
 * adb shell wm density 240
 
-Developer mode
-Open Settings
-Search for build number
-click on the build number 7 times to enter developer mode
+### Developer mode
+1. Open Settings
+1. Search for build number
+1. click on the build number 7 times to enter developer mode
 
-Screen saver
-In Settings->Display open Screen Saver
-Click on When to start
-choose never
+### Screen saver
+1. In Settings->Display open Screen Saver
+1. Click on When to start
+1. choose never
 
-Stay awake
-Open Settings
-Search for Stay awake
-Turn Stay awake on
+### Stay awake
+1. Open Settings
+1. Search for Stay awake
+1. Turn Stay awake on
 
-Google play
-Tilyuser:geo2018connect
-logging in seems to update
+### Google play
+1. Tilyuser:geo2018connect
+1. logging in seems to update
 
-install latest geoconnectable from http://botherconsulting.com/index.php/geoconnectable-android-releases/ by clicking on the appropriate link. It will download the app file and then Android will ask questions about installing it.  It's the internet, just answer yes to all questions. [Notes for getting updates](nets-for-getting-updates)
+### install latest geoconnectable
+from http://botherconsulting.com/index.php/geoconnectable-android-releases/ by clicking on the appropriate link. It will download the app file and then Android will ask questions about installing it.  It's the internet, just answer yes to all questions. [Notes for getting updates](nets-for-getting-updates)
 
 
-install https://play.google.com/store/apps/details?id=com.autostart and set up to autostart geoconnectable
+### install autostart
+https://play.google.com/store/apps/details?id=com.autostart and set up to autostart geoconnectable
