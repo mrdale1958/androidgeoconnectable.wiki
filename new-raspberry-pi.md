@@ -35,11 +35,11 @@ set python 3 as default
 
 `git clone https://github.com/mrdale1958/phidgetswebsockets.git` - installs the server
 
-`crontab -e` - make the server start automatically at boot time
+`crontab -e` - make the server start automatically at boot time. Choose option 3 for vim.tiny editor
 
 `i` - enter input mode in the editor
 
-`@boot ~pi/phidgetwebsockets/sensorserver 2>1 /var/log/tilty/cronlog` - type in the required command
+`@reboot ~pi/phidgetwebsockets/sensorserver 2>1 /var/log/tilty/cronlog` - type in the required command
 
 `ESC` - hit the escape key (ESC) to get out of input mode
 
