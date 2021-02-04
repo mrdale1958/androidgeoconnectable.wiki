@@ -1,4 +1,4 @@
-1. erase disk and install ubuntu Ubuntu user tilty:tiltyslc2018
+1. erase disk and install ubuntu Ubuntu user tilty:tiltyslc2021
 1. download latest rpm from android-x86.org
 1. sudo apt install alien
 1. cd Downloads/
